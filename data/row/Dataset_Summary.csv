@@ -1,0 +1,14 @@
+﻿Table,Rows,Columns
+Customers,1250,5
+Service_Areas,20,4
+Service_Requests,2500,17
+Call_Center_Agents,12,5
+Call_Interactions,6366,11
+Technicians,30,8
+Technician_Shifts,7864,7
+Technician_Assignments,3121,10
+Service_Visits,2936,14
+Parts_Catalog,15,5
+Parts_Usage,717,10
+Customer_Feedback,1916,10
+Request_Status_History,19039,6

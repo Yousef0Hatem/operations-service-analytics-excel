@@ -1,0 +1,21 @@
+﻿AreaID,Governorate,District,ServiceZone
+A001,Cairo,Nasr City,East
+A002,Cairo,Heliopolis,East
+A003,Cairo,New Cairo,East
+A004,Cairo,Maadi,South
+A005,Cairo,Helwan,South
+A006,Cairo,Shubra,North
+A007,Cairo,Downtown,Central
+A008,Cairo,Ain Shams,East
+A009,Cairo,Obour,East
+A010,Cairo,Mokattam,South
+A011,Giza,Dokki,West
+A012,Giza,Mohandessin,West
+A013,Giza,Haram,West
+A014,Giza,Faisal,West
+A015,Giza,6th of October,West
+A016,Giza,Sheikh Zayed,West
+A017,Giza,Agouza,West
+A018,Giza,Imbaba,West
+A019,Giza,Bulaq El Dakrour,West
+A020,Giza,Kerdasa,West

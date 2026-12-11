@@ -1,0 +1,13 @@
+﻿AgentID,AgentName,Team,Shift,ActiveStatus
+AG001,Agent 01,Team B,Morning,Active
+AG002,Agent 02,Team C,Evening,Active
+AG003,Agent 03,Team C,Night,Active
+AG004,Agent 04,Team B,Morning,Active
+AG005,Agent 05,Team A,Night,Active
+AG006,Agent 06,Team A,Evening,Active
+AG007,Agent 07,Team B,Morning,Active
+AG008,Agent 08,Team A,Night,Active
+AG009,Agent 09,Team B,Morning,Active
+AG010,Agent 10,Team A,Morning,Active
+AG011,Agent 11,Team C,Evening,Active
+AG012,Agent 12,Team C,Evening,Active

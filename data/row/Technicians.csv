@@ -1,0 +1,31 @@
+﻿TechnicianID,TechnicianName,Specialty,Team,SeniorityLevel,BaseAreaID,HireDate,ActiveStatus
+T001,Technician 01,Air Conditioning,Team 1,Senior,A015,2021-05-29,Active
+T002,Technician 02,Refrigerators,Team 1,Senior,A017,2024-06-27,Active
+T003,Technician 03,Air Conditioning,Team 1,Senior,A013,2023-06-02,Active
+T004,Technician 04,Electrical Appliances,Team 1,Senior,A002,2021-07-23,Active
+T005,Technician 05,Washing Machines,Team 1,Mid-level,A008,2024-08-14,Active
+T006,Technician 06,Electrical Appliances,Team 1,Senior,A011,2024-07-16,Active
+T007,Technician 07,Washing Machines,Team 2,Mid-level,A011,2022-02-27,Active
+T008,Technician 08,Air Conditioning,Team 2,Junior,A008,2021-07-31,Active
+T009,Technician 09,Air Conditioning,Team 2,Junior,A019,2021-06-14,Active
+T010,Technician 10,Electrical Appliances,Team 2,Mid-level,A006,2022-05-03,Active
+T011,Technician 11,Air Conditioning,Team 2,Senior,A014,2022-07-11,Active
+T012,Technician 12,Electrical Appliances,Team 2,Mid-level,A007,2022-12-21,Active
+T013,Technician 13,Air Conditioning,Team 3,Junior,A009,2021-09-02,Active
+T014,Technician 14,General Maintenance,Team 3,Junior,A010,2021-12-01,Active
+T015,Technician 15,Refrigerators,Team 3,Junior,A011,2024-01-10,Active
+T016,Technician 16,Washing Machines,Team 3,Mid-level,A008,2023-03-09,Active
+T017,Technician 17,Washing Machines,Team 3,Mid-level,A002,2024-06-27,Active
+T018,Technician 18,Air Conditioning,Team 3,Mid-level,A006,2024-08-20,Active
+T019,Technician 19,General Maintenance,Team 4,Senior,A015,2023-05-05,Active
+T020,Technician 20,Air Conditioning,Team 4,Mid-level,A008,2021-06-08,Active
+T021,Technician 21,Air Conditioning,Team 4,Junior,A005,2021-04-06,Active
+T022,Technician 22,Refrigerators,Team 4,Junior,A008,2024-07-03,Active
+T023,Technician 23,Washing Machines,Team 4,Senior,A013,2023-09-07,Active
+T024,Technician 24,General Maintenance,Team 4,Senior,A003,2022-02-07,Active
+T025,Technician 25,Air Conditioning,Team 5,Junior,A003,2021-11-04,Active
+T026,Technician 26,Refrigerators,Team 5,Junior,A015,2024-11-06,Active
+T027,Technician 27,Air Conditioning,Team 5,Junior,A011,2022-12-18,Active
+T028,Technician 28,Refrigerators,Team 5,Senior,A002,2022-11-04,Active
+T029,Technician 29,Electrical Appliances,Team 5,Junior,A013,2022-08-18,Active
+T030,Technician 30,Refrigerators,Team 5,Mid-level,A014,2021-11-30,Active

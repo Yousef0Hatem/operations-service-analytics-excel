@@ -1,0 +1,16 @@
+﻿PartID,PartName,PartCategory,StandardUnitCost,ActiveStatus
+P001,Compressor,Cooling,1850,Active
+P002,Thermostat,Electrical,420,Active
+P003,Drain Pump,Mechanical,650,Active
+P004,Door Seal,Mechanical,380,Active
+P005,Control Board,Electrical,1250,Active
+P006,Capacitor,Electrical,180,Active
+P007,Fan Motor,Mechanical,900,Active
+P008,Water Valve,Mechanical,310,Active
+P009,Heating Element,Electrical,540,Active
+P010,Refrigerant Kit,Cooling,700,Active
+P011,Sensor,Electrical,260,Active
+P012,Belt,Mechanical,220,Active
+P013,Filter,Maintenance,150,Active
+P014,Ignition Module,Electrical,780,Active
+P015,Installation Kit,Installation,350,Active
