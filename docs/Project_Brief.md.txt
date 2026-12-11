@@ -1,0 +1,38 @@
+# Field Service Operations Analysis
+
+## Project Overview
+An end-to-end analysis of field service operations
+for a home appliance maintenance company
+operating across Cairo and Giza, Egypt.
+
+## Business Context
+The company receives maintenance requests from customers,
+assigns technicians, schedules service visits,
+tracks repair activities, and collects customer feedback.
+
+## Project Objective
+Analyze operational performance and identify
+opportunities to improve technician productivity,
+appointment reliability, service efficiency,
+and customer satisfaction.
+
+## Dataset Overview
+- 2,500 service requests
+- 1,250 customers
+- 30 technicians
+- 12 call center agents
+- 20 service areas
+- Data period: January - December 2025
+
+## Analytical Scope
+- Call center performance
+- Technician assignment
+- Technician productivity
+- Appointment and SLA performance
+- Service visit efficiency
+- Repeat visits and parts usage
+- Customer satisfaction
+- Geographic performance
+
+
+
